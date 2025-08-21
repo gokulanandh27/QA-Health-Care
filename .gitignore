@@ -1,0 +1,5 @@
+echo .env > .gitignore
+echo chatbot_env/ >> .gitignore  
+echo __pycache__/ >> .gitignore
+echo *.pyc >> .gitignore
+echo .streamlit/ >> .gitignore
